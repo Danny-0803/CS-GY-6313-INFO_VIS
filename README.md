@@ -83,16 +83,30 @@ A 2025 day is compared with the day 364 days earlier, and a 2026 day with the da
 
 
 ## Milestones
-- Milestone 2 (data analysis and sketches): the Milestone_2 folder.
 
-- Milestone 3 (D3 visualizations): the Observable notebook : https://observablehq.com/@ds8953/the-9-line-what-changed-after-new-york-started-congestion-pricing 
-    
-    How to view it:
-    - Open the link in any web browser. You don't need an account or any installs.
-    - Read from top to bottom. Each question has its question, the D3 chart, the D3 code under the chart, and a "What the visualization shows" section.
-    - Use the buttons, menu and checkboxes above each chart, and hover over points, cells and stations to see exact numbers. On the subway map, scroll to zoom, drag to move and double-click to reset.
+- **Milestone 2 (data analysis and sketches):** the `Milestone_2` folder.
+
+- **Milestone 3 (first draft, D3 visualizations, submitted Nov 16):** the `Milestone_3` folder, which links a saved snapshot of the notebook as it was submitted.
+
+- **Milestone 4 (second draft):** the live Observable notebook: https://observablehq.com/@ds8953/the-9-line-what-changed-after-new-york-started-congestion-pricing
+
+  How to view it:
+  1. Open the link in any web browser. You don't need an account or any installs.
+  2. Read from top to bottom. The notebook has an introduction, then for each question: the question, the D3 chart, a "What the visualization shows" section and an answer. After the questions come the conclusion, the division of responsibilities, what changed since Milestone 3, data and code, and the AI use statement.
+  3. Use the buttons, menu and checkboxes above each chart, and hover over points, cells and stations to see exact numbers. On the subway map, scroll to zoom, drag to move and double-click to reset.
+  4. The D3 code for each chart is hidden by default so the notebook is easier to read. To see it, open the notebook in Observable and expand the cell above each chart. All the code is also in this repository.
+
+
+## Division of responsibilities and contributions
+
+The team divided responsibility between the data and initial visualization implementation, and the Milestone 4 analysis, communication, and presentation work.
+
+**Devansh Sharma** led data collection and preprocessing, the date-matching logic, processed-table preparation, and the initial D3 visualizations and interactive controls for Milestone 2 and Milestone 3. Also maintained the initial notebook and repository implementation.
+
+**Darsh Shani** led the Milestone 4 report preparation, the interpretation and explanation of findings, the incorporation of instructor feedback, and the documentation. He also took responsibility for notebook presentation refinements and coordinating the Milestone 4 review.
+
 
 ## AI use
 
-We used Claude and ChatGPT to help generate ideas and to grasp a clear explanation of the feedback. We also took help to figure out which dataset is better for each problem and how to tackle the the days matching.
+We used ChatGPT Sol (GPT-6.1) and Claude Opus (5.5). We used both tools to understand ideas, explore alternatives, and generate initial code snippets. Both members then added project-specific details, wrote the full code from the initial snippets, experimented with values and implementations. We also took help to figure out which dataset is better for each problem and how to tackle the the days matching. AI helped us refine our understanding and express our explanations in clearer English. AI contributed towards debugging and refinement suggestions, writing assistance, and additional result checks
 
