@@ -1,6 +1,8 @@
 # The $9 Line: What Changed After NYC Started Congestion Pricing
 Group: Kuch Bhi, Devansh Sharma and Darsh Shani.
 
+**Project Link**: https://observablehq.com/@ds8953/the-9-line-what-changed-after-new-york-started-congestion-pricing
+
 CS-GY 6313 Information Visualization, NYU Tandon, Fall 2026.
 
 On January 5, 2025, New York started charging most cars $9 to drive into Manhattan below 60th Street. We look at what changed after that: vehicle entries, bus speeds, how drivers time their trips around the price, and subway use. Each change is compared with a group outside the zone and with matched days in 2024. These comparisons are descriptive. We don't claim the toll alone caused any change.
@@ -19,6 +21,9 @@ Our audience is policymakers and the public in U.S. cities that are thinking abo
 
 ## What's in this repo 
 ```
+Milestone_2/       our Milestone 2 report (data analysis and sketches)
+Milestone_3/       link to a snapshot of the notebook as submitted for Milestone 3
+Milestone_4/       our Milestone 4 written report
 data/raw/          the downloaded data
 data/processed/    tables made from the raw data
 src/fetch_data.py  downloads the raw data
