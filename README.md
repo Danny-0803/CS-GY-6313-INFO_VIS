@@ -93,7 +93,9 @@ A 2025 day is compared with the day 364 days earlier, and a 2026 day with the da
 
 - **Milestone 3 (first draft, D3 visualizations, submitted Nov 16):** the `Milestone_3` folder, which links a saved snapshot of the notebook as it was submitted.
 
-- **Milestone 4 (second draft):** the live Observable notebook: https://observablehq.com/@ds8953/the-9-line-what-changed-after-new-york-started-congestion-pricing
+- **Milestone 4 (second draft):** the `Milestone_4` folder.
+
+- **Milestone 5 (Final Summary Write-up):** the live Observable notebook: https://observablehq.com/@ds8953/the-9-line-what-changed-after-new-york-started-congestion-pricing
 
   How to view it:
   1. Open the link in any web browser. You don't need an account or any installs.
@@ -110,8 +112,13 @@ The team divided responsibility between the data and initial visualization imple
 
 **Darsh Shani** led the Milestone 4 report preparation, the interpretation and explanation of findings, the incorporation of instructor feedback, and the documentation. He also took responsibility for notebook presentation refinements and coordinating the Milestone 4 review.
 
+For Milestone 5 we split the final write-up, the poster and the presentation equally. Throughout the project we chose the questions together and reviewed and tested every milestone before submitting it.
 
 ## AI use
 
-We used ChatGPT Sol (GPT-6.1) and Claude Opus (5.5). We used both tools to understand ideas, explore alternatives, and generate initial code snippets. Both members then added project-specific details, wrote the full code from the initial snippets, experimented with values and implementations. We also took help to figure out which dataset is better for each problem and how to tackle the the days matching. AI helped us refine our understanding and express our explanations in clearer English. AI contributed towards debugging and refinement suggestions, writing assistance, and additional result checks
+We used Claude Opus 5.5 and ChatGPT Sol (GPT-6.1) to help generate initial template and baseline visualization code for the notebook’s retained analyses: Q1 (vehicle entries), Q2 (bus speeds), Q3 (entries around toll-price changes and excluded-road shares), Q4 (subway fare entries), and Q7 (comparison of observed changes across years). Claude was our main AI tool for work on the notebook; ChatGPT also supported the starting code and review process.
+We used both Claude and ChatGPT to talk through how to compare days fairly: going back 364 days for 2025 and 728 days for 2026 so the weekday always matches, matching holidays to the same holiday in 2024, and what to do when a normal day lands on a 2024 holiday. We decided the final rule ourselves, including which extra days count as holidays (Christmas Eve, New Year’s Eve and the day after Thanksgiving) and keeping every match inside 2024. Claude wrote the initial matching.py code from that rule. We checked sample dates by hand against a calendar, then fixed edge cases we found: late-December days whose match fell outside 2024, and the pairs used in the 2024 vs. 2023 subway check.
+Both team members developed and fine-tuned the starting code themselves, added project-specific inputs, and experimented with code parameters, visualization settings, and alternative implementations through trial and error. After completing our implementation, we shared it with Claude and ChatGPT for proofreading, checks of the results and explanations, and help identifying and debugging possible issues. AI assistance therefore included starting code, later review, and debugging suggestions; the team’s contributions included building on that code, adapting it to the project, experimenting with implementations, and deciding on the submitted version.
+ChatGPT also assisted with M4 report preparation and explanatory wording, reviewed the submitted notebook against the instructor’s feedback, checked the main interactive controls, and drafted revision instructions and this disclosure for team review.
+
 
